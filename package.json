@@ -1,11 +1,11 @@
 {
-    "name": "@deskelio/mini-app-sdk",
+    "name": "@deskelio/sdk",
     "version": "0.1.0",
     "description": "Public contract for Deskelio mini-apps",
     "type": "module",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/Deskelio/mini-app-sdk.git"
+        "url": "git+https://github.com/Deskelio/sdk.git"
     },
     "publishConfig": {
         "access": "public"
