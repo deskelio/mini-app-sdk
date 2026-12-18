@@ -1,0 +1,32 @@
+{
+    "name": "@deskelio/mini-app-sdk",
+    "version": "0.1.0",
+    "description": "Public contract for Deskelio mini-apps",
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Deskelio/mini-app-sdk.git"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "files": [
+        "dist"
+    ],
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "scripts": {
+        "build": "tsc"
+    },
+    "peerDependencies": {
+        "react": "^19.0.0"
+    },
+    "devDependencies": {
+        "typescript": "~7.0.2",
+        "@types/react": "^19.3.0"
+    }
+}
